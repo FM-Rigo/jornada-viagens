@@ -72,18 +72,33 @@ body {
   background-size: cover;
 }
 
-#sanAnCard{
+#sanAnCard {
   background-image: url(../img/bg-san-andreas.jpg);
   background-size: cover;
   background-color: rgba(#000, 50%);
 }
 
-#paraibaCard{
+#paraibaCard {
   background-image: url(../img/bg-paraiba.jpg);
   background-size: cover;
 }
 
-#manausCard{
+#manausCard {
   background-image: url(../img/bg-manaus.jpg);
   background-size: cover;
+}
+
+.destinations {
+  margin-top: 88px;
+  padding: 0 100px;
+}
+
+.payment {
+  margin-top: 88px;
+  padding: 0 100px;
+}
+
+.reviews {
+  margin-top: 88px;
+  padding: 0 100px;
 }
