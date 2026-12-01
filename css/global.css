@@ -70,20 +70,20 @@ body {
 #jpnCard {
   background-image: url(../img/bg-japao.jpg);
   background-size: cover;
+  backdrop-filter:;
 }
 
-#sanAnCard{
+#sanAnCard {
   background-image: url(../img/bg-san-andreas.jpg);
   background-size: cover;
-  background-color: rgba(#000, 50%);
 }
 
-#paraibaCard{
+#paraibaCard {
   background-image: url(../img/bg-paraiba.jpg);
   background-size: cover;
 }
 
-#manausCard{
+#manausCard {
   background-image: url(../img/bg-manaus.jpg);
   background-size: cover;
 }

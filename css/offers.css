@@ -1,3 +1,4 @@
+
 .offer-card {
   display: flex;
   flex-direction: column;
@@ -18,11 +19,6 @@
   background-color: var(--secondary-color);
   border: none;
   margin: 16px auto 32px;
-}
-
-.destines {
-  margin-top: 88px;
-  padding: 0 100px;
 }
 
 .payment {
