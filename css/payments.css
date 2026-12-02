@@ -1,0 +1,123 @@
+.payments .image-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  height: 460px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+.payments {
+  width: 312px;
+  margin: 0 auto 88px;
+  transition: ease-in, 0.3s;
+}
+
+/* .content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin: 0 4px 0 4px;
+} */
+
+.payments .section-title {
+  margin-top: 88px;
+}
+
+.payments .content-container .text-content .content-title {
+  margin-bottom: 24px;
+}
+
+.payments .content-container .image-gallery .image.first {
+  background: url(../img/gallery1-mobile.png) no-repeat;
+  background-size: cover;
+}
+.payments .content-container .image-gallery .image.second {
+  background: url(../img/gallery2-mobile.png) no-repeat;
+  background-size: cover;
+}
+.payments .content-container .image-gallery .image.thirdy {
+  background: url(../img/gallery3-mobile.png) no-repeat;
+  background-size: cover;
+}
+.payments .content-container .image-gallery .image.colspan-2 {
+  grid-column: span 2;
+}
+
+/* PACOTES DE VIAGENS */
+.travel-packages.payments .content-container .image-gallery .image.first {
+  background: url(../img/travel-packages/gallery3-mobile.png) no-repeat;
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.second {
+  background: url(../img/travel-packages/gallery2-mobile.png) no-repeat;
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.thirdy {
+  background: url(../img/travel-packages/gallery3-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+@media screen and (min-width: 768px) {
+  .payments .content-container .image-gallery .image.first {
+    background: url(../img/gallery1-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .payments .content-container .image-gallery .image.second {
+    background: url(../img/gallery2-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .payments .content-container .image-gallery .image.thirdy {
+    background: url(../img/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  /* PACOTES DE VIAGENS */
+  .travel-packages.payments .content-container .image-gallery .image.first {
+    background: url(../img/travel-packages/gallery1-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.second {
+    background: url(../img/travel-packages/gallery2-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.thirdy {
+    background: url(../img/travel-packages/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+  .payments {
+    width: 640px;
+    transition: ease-in, 0.3s;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .payments {
+    width: 900px;
+    transition: ease-in, 0.3s;
+  }
+  .payments .content-container .text-content .content-title {
+    margin-top: 0;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .payments .content-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  .payments .content-container .text-content {
+    width: 360px;
+  }
+  .payments .content-container .image-gallery {
+    width: 790px;
+    margin: 0;
+  }
+  .payments {
+    width: 1200px;
+    transition: ease-in, 0.3s;
+  }
+  .payments .content-container .text-content .content-title {
+    margin-top: 0;
+  }
+}
