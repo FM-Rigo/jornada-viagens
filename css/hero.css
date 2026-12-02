@@ -43,5 +43,7 @@
   }
   .hero h2 {
     padding: 88px 160px;
+    width: 1200px;
+    margin: auto;
   }
 }
