@@ -15,7 +15,8 @@
 }
 
 .destinations {
-  margin-inline: auto;
+  width: 312px;
+  margin: 0 auto 88px;
 }
 
 .destinations .section-title h2 {
@@ -36,7 +37,7 @@
   background-size: cover;
 }
 
-.destinations .item header h3 {
+.destinations .item header h4 {
   margin: 24px 0;
 }
 .destinations .item p {
@@ -50,6 +51,7 @@
 @media screen and (min-width: 768px) {
   .destinations {
     width: 648px;
+    transition: ease-in, 0.3s;
   }
   .destinations .item .img-item {
     width: 100%;
@@ -70,6 +72,7 @@
 @media screen and (min-width: 1024px) {
   .destinations {
     width: 900px;
+    transition: ease-in, 0.3s;
   }
 
   .destinations .item .img-item {
@@ -80,6 +83,7 @@
 @media screen and (min-width: 1440px) {
   .destinations {
     width: 1200px;
+    transition: ease-in, 0.3s;
   }
   .destination-items {
     flex-direction: row;
