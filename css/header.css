@@ -93,9 +93,8 @@ nav {
     display: none;
   }
   .list-link li a:hover {
-    transition: ease-in, 0.3s;
     color: var(--primary-color);
-    font-size: 24.5px;
+    transition: ease-in, 0.2s;
   }
 }
 
