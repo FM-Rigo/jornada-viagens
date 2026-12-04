@@ -53,14 +53,14 @@ body {
 }
 
 .content-title {
-    font-size: 28px;
-    font-weight: var(--title-weight);
+  font-size: 28px;
+  font-weight: var(--title-weight);
 }
 
 .content-text {
-    font-size: 20px;
-    font-weight: var(--text-weight);
-    line-height: 32px;
+  font-size: 20px;
+  font-weight: var(--text-weight);
+  line-height: 32px;
 }
 
 @media screen and (min-width: 768px) {
@@ -96,4 +96,20 @@ body {
 #manausCard {
   background-image: url(../img/bg-manaus.jpg);
   background-size: cover;
+}
+
+.list-links li a {
+  text-decoration: none;
+  color: var(--text-secondary-color);
+  list-style: none;
+  transition: ease-in, 0.2s;
+}
+
+.list-links .active {
+  text-decoration: underline;
+}
+
+.list-links li a:hover {
+  color: var(--primary-color);
+  transition: ease-in, 0.2s;
 }

@@ -33,7 +33,9 @@
 .travel-packages.bottom-hero .hero-img {
   background: url(../img/travel-packages/japan-bg-bottom-hero-mobile.png)
     no-repeat;
+  position: static;
   background-size: cover;
+  margin-top: 88px;
 }
 .travel-packages .hero-content {
   padding: 65px 24px;
